@@ -34,7 +34,9 @@ This project explores the spectral and dynamical properties of the PXP Hamiltoni
 
 ## Technologies
 
-Python · NumPy · SciPy · Matplotlib · Jupyter Notebook · LaTeX
+- NumPy, numerical linear algebra and complex-valued computations
+- SciPy, sparse matrix representations, dense and iterative eigensolvers, matrix-free linear operators
+- NetworkX, graph-based Hamiltonian analysis and connected-component decomposition
 
 ## Author
 
