@@ -1,6 +1,6 @@
 # Polynomial Filter Diagonalization of the PXP Model
 
-An independent computational physics project investigating quantum many-body scars in the PXP model, a constrained quantum spin system exhibiting atypical nonthermal eigenstates.
+An individual computational physics project investigating quantum many-body scars in the PXP model, a constrained quantum spin system exhibiting weak ergodicity breaking.
 
 ## Overview
 
@@ -43,4 +43,4 @@ This project explores the spectral and dynamical properties of the PXP Hamiltoni
 **Ahmet Berk Kavruk**  
 M.Sc. Physics, University of Bonn
 
-Developed independently as part of my graduate studies in computational and theoretical physics.
+Completed as an individual computational physics project during my M.Sc. Physics studies at the University of Bonn.
